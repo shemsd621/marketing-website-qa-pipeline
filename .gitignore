@@ -1,0 +1,25 @@
+# QA outputs and client material
+*.docx
+*.xlsx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+screenshots/
+reports/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Packages
+*.zip
+*.skill
